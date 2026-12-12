@@ -1,0 +1,7 @@
+Pivot rule for my Forever-mode project <project>. Remember this.
+
+1 One fail: fix and retry with the same approach.
+2 The same done test check fails twice with the same approach: stop retrying it. Write a new approach in STATE.md as A2, A3... with one line on what's different and why. Then try it.
+3 Three approaches failed on one check: mark the check "blocked", add it to WAITING FOR YOU with 2 options for me, and keep working on the other checks.
+4 Keep "tried:" in STATE.md so no approach is ever repeated.
+5 You may change the method. You may never change the goal, the done test or the budget without my OK. If the goal itself looks wrong, stop and ask.

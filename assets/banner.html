@@ -1,0 +1,86 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--g:linear-gradient(100deg,#ff9a5a 0%,#ef4f86 28%,#8b5cf6 55%,#4f7cff 78%,#38bdf8 100%)}
+html,body{width:1280px;height:640px;background:#07070b;color:#fff;font-family:Inter,sans-serif;overflow:hidden}
+.wrap{position:relative;width:1280px;height:640px;padding:50px 60px;overflow:hidden}
+.glow{position:absolute;right:-180px;top:-220px;width:760px;height:760px;border-radius:50%;background:radial-gradient(circle,rgba(139,92,246,.30),rgba(239,79,134,.12) 45%,transparent 70%)}
+.glow2{position:absolute;left:-260px;bottom:-320px;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(255,154,90,.16),transparent 65%)}
+.bar{position:absolute;left:0;top:0;width:100%;height:6px;background:var(--g)}
+.brand{position:relative;display:flex;align-items:center;gap:14px;font-weight:600;letter-spacing:.34em;font-size:18px;color:#e9e9f2}
+.brand svg{width:50px;height:34px}
+h1{position:relative;margin-top:46px;font-weight:900;font-size:52px;line-height:1.08;letter-spacing:-.035em;width:700px;white-space:nowrap}
+h1 span{background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{position:relative;margin-top:24px;font-size:21px;line-height:1.42;color:#c9c9d6;width:620px}
+.sub b{color:#fff;font-weight:600}
+.vs{position:relative;margin-top:34px;display:flex;gap:12px;width:620px}
+.card{flex:1;border-radius:16px;padding:13px 16px;font-size:14px;line-height:1.35;color:#a9a9bd;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12)}
+.card .k{font-size:11px;font-weight:600;letter-spacing:.2em;color:#7c7c92;margin-bottom:5px}
+.card .v{font-size:17px;font-weight:700;color:#d5d5e0}
+.card.g{position:relative;background:rgba(18,14,30,.9);border:1px solid transparent;background-clip:padding-box}
+.card.g:before{content:"";position:absolute;inset:-1px;border-radius:17px;padding:1.5px;background:var(--g);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.card.g .k{color:#c9b8ff}
+.card.g .v{color:#fff}
+.by{position:absolute;left:60px;bottom:36px;font-family:'JetBrains Mono',monospace;font-size:16px;color:#8d8da0}
+.by b{color:#fff;font-weight:600}
+.panel{position:absolute;right:60px;top:60px;width:456px;border-radius:22px;background:rgba(16,16,24,.9);border:1px solid rgba(255,255,255,.10);box-shadow:0 30px 80px rgba(0,0,0,.5);overflow:hidden}
+.ph{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;border-bottom:1px solid rgba(255,255,255,.08);font-size:13px;font-weight:600;letter-spacing:.2em;color:#9a9ab0}
+.ph i{font-style:normal;color:#fff;letter-spacing:.06em;font-weight:500;font-size:12px;opacity:.7}
+.week{display:flex;gap:8px;padding:18px 22px 8px;align-items:flex-end;height:168px}
+.day{flex:1;display:flex;flex-direction:column;align-items:center;gap:7px}
+.col{width:100%;border-radius:8px 8px 4px 4px;background:var(--g);background-size:100% 120px;background-position:bottom}
+.dots{display:flex;gap:3px}
+.dots s{width:7px;height:7px;border-radius:50%;background:#8b5cf6;opacity:.9}
+.dl{font-family:'JetBrains Mono',monospace;font-size:11px;color:#6f6f84}
+.sc{font-family:'JetBrains Mono',monospace;font-size:11px;color:#b9b9cc}
+.legend{display:flex;justify-content:space-between;padding:4px 22px 10px;font-size:11px;color:#6f6f84;font-family:'JetBrains Mono',monospace}
+.rows{padding:4px 22px 14px;font-family:'JetBrains Mono',monospace;font-size:13.5px;border-top:1px solid rgba(255,255,255,.07)}
+.r{display:flex;align-items:center;height:33px;border-bottom:1px dashed rgba(255,255,255,.07)}
+.r:last-child{border-bottom:0}
+.t{width:58px;color:#5d5d72;font-size:12px}
+.f{flex:1;color:#ededf5}
+.ok{color:#38bdf8;font-weight:600}
+.w{color:#ff9a5a;font-weight:600}
+.mascot{position:absolute;right:66px;bottom:22px;width:118px;height:77px;filter:drop-shadow(0 14px 28px rgba(139,92,246,.5))}
+.tag{position:absolute;right:200px;bottom:40px;font-family:"JetBrains Mono",monospace;font-size:15px;color:#8d8da0;text-align:right;line-height:1.5}
+.tag b{color:#fff;font-weight:600}
+</style></head>
+<body><div class="wrap">
+  <div class="bar"></div><div class="glow"></div><div class="glow2"></div>
+  <div class="brand">
+    <svg viewBox="0 0 52 34"><defs><linearGradient id="gb" gradientUnits="userSpaceOnUse" x1="4" y1="1" x2="49" y2="31"><stop offset="0" stop-color="#ff9a5a"/><stop offset=".3" stop-color="#ef4f86"/><stop offset=".6" stop-color="#8b5cf6"/><stop offset=".85" stop-color="#4f7cff"/><stop offset="1" stop-color="#38bdf8"/></linearGradient></defs><g fill="url(#gb)"><circle cx="15" cy="20" r="11"/><circle cx="26" cy="13" r="12"/><circle cx="38" cy="20" r="11"/><rect x="15" y="18" width="23" height="13"/></g><rect x="21.5" y="15" width="3.4" height="8" rx="1.7" fill="#fff"/><rect x="28" y="15" width="3.4" height="8" rx="1.7" fill="#fff"/></svg>
+    GROKBOT FOREVER MODE
+  </div>
+  <h1>Astra works for a day.<br><span>GrokBot works every day.</span></h1>
+  <div class="sub"><b>7 pieces · 6 night routines · 1 installer.</b> Your GrokBot works the goal in chunks, saves a checkpoint, wakes up and keeps going until the done test passes.</div>
+  <div class="vs">
+    <div class="card"><div class="k">ASTRA 6.3 · PERSISTENT</div><div class="v">one run, up to 24 h</div>billed per token in the API</div>
+    <div class="card g"><div class="k">GROKBOT · FOREVER</div><div class="v">a run every few hours</div>until done · your pool, your stop rules</div>
+  </div>
+  <div class="by">open source · free · by <b>@vartekxx</b></div>
+
+  <div class="panel">
+    <div class="ph"><span>ONE PROJECT, ONE WEEK</span><i>example</i></div>
+    <div class="week">
+      <div class="day"><span class="sc">1/7</span><div class="col" style="height:12px"></div><div class="dots"><s></s><s></s><s></s></div><span class="dl">MON</span></div>
+      <div class="day"><span class="sc">2/7</span><div class="col" style="height:24px"></div><div class="dots"><s></s><s></s><s></s></div><span class="dl">TUE</span></div>
+      <div class="day"><span class="sc">3/7</span><div class="col" style="height:36px"></div><div class="dots"><s></s><s></s><s></s></div><span class="dl">WED</span></div>
+      <div class="day"><span class="sc">3/7</span><div class="col" style="height:36px;opacity:.55"></div><div class="dots"><s></s><s></s><s></s></div><span class="dl">THU</span></div>
+      <div class="day"><span class="sc">5/7</span><div class="col" style="height:60px"></div><div class="dots"><s></s><s></s><s></s></div><span class="dl">FRI</span></div>
+      <div class="day"><span class="sc">6/7</span><div class="col" style="height:72px"></div><div class="dots"><s></s><s></s><s></s></div><span class="dl">SAT</span></div>
+      <div class="day"><span class="sc">7/7</span><div class="col" style="height:84px"></div><div class="dots"><s></s><s></s></div><span class="dl">SUN</span></div>
+    </div>
+    <div class="legend"><span>bar = done test score</span><span>● = a night run</span></div>
+    <div class="rows">
+      <div class="r"><span class="t">01:00</span><span class="f">run #19 · read STATE.md</span><span class="ok">resume</span></div>
+      <div class="r"><span class="t">01:22</span><span class="f">C6 failed twice → approach A2</span><span class="w">pivot</span></div>
+      <div class="r"><span class="t">03:00</span><span class="f">run #20 · C6 pass · Checker agrees</span><span class="ok">✓</span></div>
+      <div class="r"><span class="t">03:01</span><span class="f">"send intro email" → waiting for you</span><span class="w">ask</span></div>
+      <div class="r"><span class="t">08:00</span><span class="f">☀ report · 7/7 · routine paused</span><span class="ok">done</span></div>
+    </div>
+  </div>
+  <div class="tag">send it to your GrokBot:<br><b>"set up GROKBOT.md"</b></div>
+  <svg class="mascot" viewBox="0 0 52 34"><g fill="url(#gb)"><circle cx="15" cy="20" r="11"/><circle cx="26" cy="13" r="12"/><circle cx="38" cy="20" r="11"/><rect x="15" y="18" width="23" height="13"/></g><rect x="21.5" y="15" width="3.4" height="8" rx="1.7" fill="#fff"/><rect x="28" y="15" width="3.4" height="8" rx="1.7" fill="#fff"/></svg>
+</div></body></html>

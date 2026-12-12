@@ -1,0 +1,2 @@
+Change the schedule of my routine "Forever · <project>" to 01:00, 03:00 and 05:00 in my time zone (21 runs a week). Show me the old and new schedule and wait for my OK. Don't press Test.
+Keep the run instruction exactly as it is. Add one rule: at night, never message me. Anything for me goes into WAITING FOR YOU, and the 08:00 morning report picks it up.
